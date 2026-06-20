@@ -1,0 +1,31 @@
+services:
+  # Backend — Node.js API
+  - type: web
+    name: ertiqaa-backend
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: FRONTEND_URL
+        value: https://ertiqaa-academy.onrender.com
+      - key: ANTHROPIC_API_KEY
+        sync: false
+
+  # Frontend — React Static Site
+  - type: static
+    name: ertiqaa-academy
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: build
+    envVars:
+      - key: REACT_APP_BACKEND_URL
+        value: https://ertiqaa-backend.onrender.com
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

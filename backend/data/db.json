@@ -1,0 +1,410 @@
+{
+  "users": [
+    {
+      "id": "u-001",
+      "name": "هدى عبد العظيم",
+      "nameEn": "Huda Elmuthefer",
+      "email": "admin@ertiqaa.iq",
+      "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "super_admin",
+      "avatar": "ه",
+      "color": "#F5C842",
+      "points": 9999,
+      "streak": 0,
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "isActive": true
+    },
+    {
+      "id": "u-003",
+      "name": "خالد الحربي",
+      "nameEn": "Khalid Al-Harbi",
+      "email": "student@ertiqaa.iq",
+      "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "student",
+      "avatar": "خ",
+      "color": "#14B8A6",
+      "points": 2840,
+      "streak": 14,
+      "enrolledCourses": [],
+      "completedCourses": [],
+      "certificates": [],
+      "achievements": [
+        "ach-001",
+        "ach-002"
+      ],
+      "createdAt": "2024-02-15T00:00:00.000Z",
+      "isActive": true
+    },
+    {
+      "id": "u-huda",
+      "name": "هدى عبد العظيم",
+      "nameEn": "Huda Elmuthefer",
+      "email": "instructor@ertiqaa.iq",
+      "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "instructor",
+      "avatar": "ه",
+      "color": "#F5C842",
+      "points": 5000,
+      "streak": 30,
+      "title": "رئيسة قسم IT | مطوّرة Full Stack",
+      "titleEn": "Head of IT | Full Stack Developer",
+      "specialization": "برمجة وتطوير",
+      "specializationEn": "Programming & Development",
+      "experience": "20",
+      "rating": 4.9,
+      "totalStudents": 0,
+      "totalRevenue": 0,
+      "bio": "مهندسة معلومات من البصرة متخصصة في تطوير الأنظمة التعليمية وإدارة تقنية المعلومات. خبرة أكثر من 20 سنة في مجال IT.",
+      "bioEn": "IT Engineer from Basra specialized in educational systems and IT management. 20+ years of experience.",
+      "phone": "+964 771 409 7770",
+      "workHours": "9:00 - 17:00",
+      "availableDays": [
+        "السبت",
+        "الأحد",
+        "الاثنين",
+        "الثلاثاء",
+        "الأربعاء"
+      ],
+      "social": {
+        "linkedin": "linkedin.com/in/huda-elmuthefer",
+        "github": "github.com/HudaElmuthefer",
+        "email": "halmuthefer@gmail.com"
+      },
+      "createdAt": "2024-01-01T00:00:00.000Z",
+      "isActive": true
+    },
+    {
+      "id": "u-elyaza",
+      "name": "الياذه فاتح جمال",
+      "nameEn": "Elyaza Elfatih Jamal",
+      "email": "elyaza@ertiqaa.iq",
+      "password": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "instructor",
+      "avatar": "ا",
+      "color": "#8B5CF6",
+      "points": 3000,
+      "streak": 10,
+      "title": "خبيرة إدارة المشاريع",
+      "titleEn": "Project Management Expert",
+      "specialization": "إدارة مشاريع",
+      "specializationEn": "Project Management",
+      "experience": "10",
+      "rating": 4.8,
+      "totalStudents": 0,
+      "totalRevenue": 0,
+      "bio": "خبيرة في Primavera P6 وإدارة المشاريع الهندسية والإنشائية",
+      "bioEn": "Expert in Primavera P6 and engineering project management",
+      "phone": "",
+      "workHours": "9:00 - 17:00",
+      "availableDays": [
+        "الأحد",
+        "الاثنين",
+        "الثلاثاء",
+        "الأربعاء",
+        "الخميس"
+      ],
+      "social": {},
+      "createdAt": "2024-01-15T00:00:00.000Z",
+      "isActive": true
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-001",
+      "name": "برمجة وتطوير",
+      "nameEn": "Programming & Dev",
+      "icon": "💻",
+      "courseCount": 1,
+      "color": "#3B82F6"
+    },
+    {
+      "id": "cat-002",
+      "name": "ذكاء اصطناعي",
+      "nameEn": "Artificial Intelligence",
+      "icon": "🤖",
+      "courseCount": 0,
+      "color": "#14B8A6"
+    },
+    {
+      "id": "cat-003",
+      "name": "تصميم وإبداع",
+      "nameEn": "Design & Creative",
+      "icon": "🎨",
+      "courseCount": 0,
+      "color": "#F97316"
+    },
+    {
+      "id": "cat-004",
+      "name": "علم البيانات",
+      "nameEn": "Data Science",
+      "icon": "📊",
+      "courseCount": 0,
+      "color": "#8B5CF6"
+    },
+    {
+      "id": "cat-005",
+      "name": "أمن سيبراني",
+      "nameEn": "Cybersecurity",
+      "icon": "🔒",
+      "courseCount": 0,
+      "color": "#EF4444"
+    },
+    {
+      "id": "cat-006",
+      "name": "تطوير أعمال",
+      "nameEn": "Business Dev",
+      "icon": "💼",
+      "courseCount": 0,
+      "color": "#F5C842"
+    },
+    {
+      "id": "cat-007",
+      "name": "حوسبة سحابية",
+      "nameEn": "Cloud Computing",
+      "icon": "☁️",
+      "courseCount": 0,
+      "color": "#10B981"
+    },
+    {
+      "id": "cat-008",
+      "name": "تطوير موبايل",
+      "nameEn": "Mobile Dev",
+      "icon": "📱",
+      "courseCount": 0,
+      "color": "#06B6D4"
+    }
+  ],
+  "courses": [
+    {
+      "id": "c-huda-001",
+      "title": "دورة برمجة كاملة من الصفر",
+      "titleEn": "Complete Programming Course from Scratch",
+      "slug": "complete-programming-course",
+      "description": "دورة شاملة في البرمجة تغطي المفاهيم الأساسية وصولاً للمستوى المتقدم، مع تطبيقات عملية حقيقية.\nيمكن للمدرب إضافة باقي محاضرات البلاي ليست من لوحة التحكم → إدارة المحتوى → الوحدات والمحاضرات.",
+      "descriptionEn": "A comprehensive programming course covering basics to advanced level with real practical applications, presented by Huda Elmuthefer in a simple and organized style.",
+      "categoryId": "cat-001",
+      "instructorId": "u-huda",
+      "price": 0,
+      "originalPrice": 99,
+      "thumbnail": "💻",
+      "thumbnailColor": "blue",
+      "level": "beginner",
+      "duration": "0h",
+      "lecturesCount": 0,
+      "studentsCount": 0,
+      "rating": 0,
+      "reviewsCount": 0,
+      "isFeatured": true,
+      "isFree": true,
+      "badge": "free",
+      "tags": [
+        "programming",
+        "coding",
+        "beginner",
+        "arabic"
+      ],
+      "curriculum": [
+        {
+          "id": "sec-huda-001",
+          "title": "الوحدة الأولى — مقدمة وأساسيات",
+          "titleEn": "Unit 1 — Introduction & Basics",
+          "lectures": [
+            {
+              "id": "lec-001",
+              "title": "المحاضرة 1 - مقدمة الدورة",
+              "titleEn": "Lecture 1 - Course Introduction",
+              "duration": "",
+              "videoUrl": "https://www.youtube.com/embed/rnl1xtC6lTQ?list=PLUK12OkY2KB5CeWeQbn1w-s7HyhQ6HHTq",
+              "videoType": "url",
+              "isFree": true,
+              "createdAt": "2024-01-01T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "quizzes": [],
+      "assignments": [],
+      "isPublished": true,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "c-elyaza-001",
+      "title": "Primavera P6 من الصفر للاحتراف",
+      "titleEn": "Primavera P6 - Zero to Professional",
+      "slug": "primavera-p6-complete",
+      "description": "دورة شاملة في برنامج Primavera P6 لإدارة وجدولة المشاريع الهندسية من الصفر حتى الاحتراف. تقدمها المدربة الياذه فاتح جمال.",
+      "descriptionEn": "Comprehensive Primavera P6 course for project scheduling and management from basics to expert level.",
+      "categoryId": "cat-006",
+      "instructorId": "u-elyaza",
+      "price": 49,
+      "originalPrice": 199,
+      "thumbnail": "📐",
+      "thumbnailColor": "purple",
+      "level": "beginner",
+      "duration": "15h",
+      "lecturesCount": 2,
+      "studentsCount": 1,
+      "rating": 0,
+      "reviewsCount": 0,
+      "isFeatured": true,
+      "isFree": false,
+      "badge": "hot",
+      "tags": [
+        "primavera",
+        "p6",
+        "project management",
+        "scheduling"
+      ],
+      "curriculum": [
+        {
+          "id": "sec-elyaza-001",
+          "title": "الوحدة الأولى — مقدمة Primavera P6",
+          "titleEn": "Unit 1 — Introduction to Primavera P6",
+          "lectures": [
+            {
+              "id": "lec-elyaza-001",
+              "title": "المحاضرة 1 — مقدمة في Primavera P6",
+              "titleEn": "Lecture 1 — Introduction to Primavera P6",
+              "duration": "",
+              "videoUrl": "https://www.youtube.com/embed/9Wt_-CAR00w",
+              "videoType": "url",
+              "isFree": true,
+              "createdAt": "2024-01-15T00:00:00.000Z"
+            },
+            {
+              "id": "lec-elyaza-002",
+              "title": "المحاضرة 2 — تفاصيل المشروع",
+              "titleEn": "Lecture 2 — Project Details",
+              "duration": "",
+              "videoUrl": "https://www.youtube.com/embed/omRZZtzUI3A",
+              "videoType": "url",
+              "isFree": false,
+              "createdAt": "2024-01-15T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "quizzes": [],
+      "assignments": [],
+      "isPublished": true,
+      "createdAt": "2024-01-15T00:00:00.000Z"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "enr-demo-001",
+      "userId": "u-003",
+      "courseId": "c-elyaza-001",
+      "progress": 0,
+      "completedLectures": [],
+      "enrolledAt": "2026-06-20T08:00:00.000Z"
+    }
+  ],
+  "certificates": [],
+  "reviews": [],
+  "blog": [],
+  "achievements": [
+    {
+      "id": "ach-001",
+      "name": "سلسلة 14 يوم",
+      "nameEn": "14-Day Streak",
+      "icon": "🔥",
+      "description": "تعلمت 14 يوم متواصل",
+      "descriptionEn": "Learned 14 days in a row",
+      "points": 500
+    },
+    {
+      "id": "ach-002",
+      "name": "طالب مميز",
+      "nameEn": "Star Student",
+      "icon": "⭐",
+      "description": "أكملت أول دورة",
+      "descriptionEn": "Completed first course",
+      "points": 300
+    },
+    {
+      "id": "ach-003",
+      "name": "بادئ سريع",
+      "nameEn": "Fast Starter",
+      "icon": "🚀",
+      "description": "أنهيت أول أسبوع",
+      "descriptionEn": "Finished the first week",
+      "points": 100
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-demo-001",
+      "userId": "u-003",
+      "userName": "خالد الحربي",
+      "courseId": "c-elyaza-001",
+      "courseTitle": "Primavera P6 من الصفر للاحتراف",
+      "instructorId": "u-elyaza",
+      "amount": 49.0,
+      "originalPrice": 49,
+      "couponCode": null,
+      "paymentMethod": "visa",
+      "instructorEarnings": 39.2,
+      "platformEarnings": 9.8,
+      "status": "completed",
+      "invoiceNumber": "INV-2026-00001",
+      "createdAt": "2026-06-20T08:00:00.000Z"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "coup-001",
+      "code": "ERTIQAA50",
+      "discountValue": 50,
+      "usageCount": 248,
+      "maxUsage": 500,
+      "isActive": true
+    },
+    {
+      "id": "coup-002",
+      "code": "WELCOME30",
+      "discountValue": 30,
+      "usageCount": 892,
+      "maxUsage": 1000,
+      "isActive": true
+    }
+  ],
+  "stats": {
+    "totalStudents": 1,
+    "totalCourses": 1,
+    "totalInstructors": 1,
+    "averageRating": 0
+  },
+  "wallets": [
+    {
+      "userId": "u-huda",
+      "balance": 0,
+      "totalRevenue": 0,
+      "totalWithdrawn": 0,
+      "pendingRevenue": 0,
+      "transactions": []
+    },
+    {
+      "userId": "u-elyaza",
+      "balance": 39.2,
+      "totalRevenue": 39.2,
+      "totalWithdrawn": 0,
+      "pendingRevenue": 0,
+      "transactions": [
+        {
+          "id": "tx-demo-001",
+          "type": "credit",
+          "amount": 39.2,
+          "description": "بيع: Primavera P6 من الصفر للاحتراف",
+          "date": "2026-06-20T08:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "withdrawals": [],
+  "paymentSettings": {
+    "instructorShare": 80,
+    "platformShare": 20,
+    "currency": "USD"
+  }
+}
